@@ -4,22 +4,83 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aviso de privacidad — Luna Videos</title>
+<meta name="description" content="Qué datos usa Luna Videos, dónde se guardan, con quién no se comparten y cómo se revoca el acceso o se eliminan los datos.">
+<link rel="canonical" href="https://eulicesmp.github.io/luna-videos/privacidad.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
 <style>
- :root{color-scheme:dark}
- body{background:#0d0e11;color:#f3f4f8;font:16px/1.65 "Segoe UI",system-ui,sans-serif;margin:0;padding:48px 22px}
- main{max-width:760px;margin:0 auto}
- h1{font-size:28px;margin:0 0 4px}
- .sub{color:#a7abb5;margin:0 0 26px}
- h2{font-size:18px;margin:30px 0 8px;padding-bottom:6px;border-bottom:1px solid #262a33}
- h3{font-size:16px;margin:24px 0 6px;color:#c8ccd6}
- a{color:#8ab4ff}
- ul{padding-left:22px;margin:8px 0} li{margin:5px 0}
- .pie{color:#7d818b;font-size:13px;margin-top:38px}
- .idioma{color:#7d818b;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:34px 0 0}
- code{background:#0a0b0e;border:1px solid #262a33;border-radius:7px;padding:2px 7px;font-family:Consolas,monospace;font-size:14px}
+:root{
+  color-scheme:light dark;
+  --bg:#0d0e11;--fg:#f3f4f8;--muted:#a7abb5;--card:#16181d;--line:#262a33;
+  --link:#8ab4ff;--code:#0a0b0e;--rule:#262a33;
+}
+@media (prefers-color-scheme: light){
+  :root{--bg:#f7f8fa;--fg:#14161b;--muted:#565c66;--card:#ffffff;--line:#e3e6ec;
+        --link:#1a4fd0;--code:#f0f2f6;--rule:#e3e6ec}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:16px/1.65 "Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  padding:0 20px}
+.envoltura{max-width:780px;margin:0 auto}
+header.top{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;
+  justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--line)}
+.marca{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:15px;
+  letter-spacing:.01em;color:var(--fg);text-decoration:none}
+.marca svg{color:var(--link);flex:none}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 10px;
+  border-radius:8px;border:1px solid transparent}
+nav a:hover{color:var(--fg);border-color:var(--line)}
+nav a[aria-current="page"]{color:var(--link);border-color:var(--line);background:var(--card)}
+main{padding:34px 0 0}
+h1{font-size:28px;line-height:1.2;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 26px;font-size:15px}
+h2{font-size:19px;margin:30px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+h3{font-size:16px;margin:22px 0 6px;color:var(--fg)}
+a{color:var(--link)}
+a:hover{text-decoration:none}
+ul{padding-left:22px;margin:8px 0}
+li{margin:6px 0}
+code{background:var(--code);border:1px solid var(--line);border-radius:7px;padding:2px 6px;
+  font-family:Consolas,ui-monospace,monospace;font-size:14px;
+  overflow-wrap:anywhere;word-break:break-word}
+.idioma{color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+  margin:36px 0 0}
+footer{margin:40px 0 0;padding:20px 0 40px;border-top:1px solid var(--line);
+  color:var(--muted);font-size:13px;display:flex;flex-wrap:wrap;gap:8px 14px;
+  justify-content:space-between;align-items:baseline}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--link);text-decoration:underline}
+@media (max-width:600px){
+  body{padding:0 14px}
+  h1{font-size:23px}
+  main{padding:24px 0 0}
+  header.top{padding:14px 0}
+  nav a{padding:5px 8px}
+  footer{flex-direction:column;gap:10px}
+}
 </style>
 </head>
 <body>
+<div class="envoltura">
+
+<header class="top">
+ <a class="marca" href="index.html">
+  <svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+   <path fill="currentColor" d="M40 8A24 24 0 0 0 40 56A40 40 0 0 1 40 8Z"/>
+  </svg>
+  Luna Videos
+ </a>
+ <nav aria-label="Principal">
+  <a href="index.html">Inicio</a>
+  <a href="terminos.html">Términos</a>
+  <a href="privacidad.html" aria-current="page">Privacidad</a>
+ </nav>
+</header>
+
 <main>
 <h1>Aviso de privacidad</h1>
 <p class="sub">Luna Videos — última actualización: 18 de diciembre de 2026.</p>
@@ -29,66 +90,91 @@ operada por Eulices Ramiro May Pérez.</p>
 
 <h2>1. Datos que usa la aplicación</h2>
 <ul>
-<li><b>Tokens de acceso</b> que entregan TikTok, YouTube e Instagram cuando el autor autoriza la
+<li><b>Tokens de acceso de OAuth</b> que entregan TikTok, Google y Meta cuando el autor autoriza la
 aplicación con su propia cuenta.</li>
 <li><b>Datos de los videos del autor</b>: título, descripción, etiquetas y el archivo de video que
 él mismo coloca en la carpeta de la cola.</li>
 <li><b>Nombre de usuario público</b> de la cuenta conectada, solo para mostrar qué cuenta quedó
 autorizada.</li>
 </ul>
+<p>La aplicación no recopila ningún otro dato: ni datos personales de otras personas, ni contactos,
+ni mensajes, ni ubicación, ni datos del dispositivo más allá del sistema de archivos de la propia
+computadora.</p>
 
 <h2>2. Dónde se guardan</h2>
 <ul>
 <li>Todo se guarda <b>localmente</b> en la computadora del autor, en el archivo
-<code>redes.json</code> de su propio equipo, con permisos restringidos al usuario.</li>
-<li>La aplicación <b>no tiene servidores propios</b>, no envía datos a ningún servicio del autor y no
-incluye analítica ni rastreo.</li>
+<code>redes.json</code>, con permisos restringidos a su usuario del sistema.</li>
+<li>La aplicación <b>no tiene servidores propios</b>, no envía datos a ningún servicio del autor y
+no incluye analítica ni rastreo.</li>
 <li>Los datos solo viajan por HTTPS a los servidores oficiales de cada plataforma (TikTok, Google y
-Meta) cuando se publica o se renueva un token.</li>
+Meta) cuando se publica un video o se renueva un token.</li>
 </ul>
 
 <h2>3. Qué no se hace</h2>
 <ul>
 <li>No se recopilan datos de otras personas.</li>
-<li>No se venden, rentan ni comparten datos con terceros con fines publicitarios.</li>
+<li>No se venden, rentan ni comparten datos con terceros, ni con fines publicitarios ni de ningún
+otro tipo.</li>
 <li>No se leen mensajes, contactos ni el contenido de otras cuentas.</li>
-<li>No se usan cookies de seguimiento en este sitio.</li>
+<li>No se publica nada sin que el autor lo elija y lo confirme dentro de la aplicación.</li>
+<li>No se usan cookies de seguimiento ni publicidad en este sitio.</li>
 </ul>
 
-<h2>4. Conservación y eliminación</h2>
+<h2>4. Terceros</h2>
+<p>La aplicación se comunica únicamente con las APIs oficiales de TikTok, Google (YouTube) y Meta
+(Instagram). El tratamiento que esas plataformas hacen de los datos se rige por sus propias
+políticas de privacidad, que no dependen del autor.</p>
+
+<h2>5. Conservación y eliminación</h2>
 <ul>
 <li>Los tokens se conservan hasta que el autor los borra o retira el acceso.</li>
 <li>El autor puede revocar el acceso en cualquier momento desde la configuración de seguridad de
 TikTok, de su cuenta de Google o de Meta; la aplicación deja de tener acceso de inmediato.</li>
-<li>Para borrar todo, basta eliminar el archivo <code>redes.json</code> de la computadora.</li>
+<li>Para borrar todo lo guardado basta eliminar el archivo <code>redes.json</code> de la
+computadora. No queda copia en ningún otro lugar porque no existen servidores del autor.</li>
+<li>Al no haber base de datos central ni cuentas de usuario, no hay nada que solicitar a un tercero
+para suprimir datos.</li>
 </ul>
 
-<h2>5. Menores de edad</h2>
+<h2>6. Menores de edad</h2>
 <p>La aplicación no está dirigida a menores y no recopila datos de menores.</p>
 
-<h2>6. Derechos y contacto</h2>
+<h2>7. Derechos y contacto</h2>
 <p>Para cualquier duda sobre estos datos, escribe a
-<a href="mailto:eulicesmp@gmail.com">eulicesmp@gmail.com</a>. Al ser una herramienta personal sin
-servidores, no hay base de datos de terceros sobre la cual ejercer derechos de acceso.</p>
+<a href="mailto:eulicesmp@gmail.com">eulicesmp@gmail.com</a>.</p>
 
-<h2>7. Cambios</h2>
-<p>Este aviso puede actualizarse; la versión vigente es la publicada en esta página.</p>
+<h2>8. Cambios</h2>
+<p>Este aviso puede actualizarse; la versión vigente es la publicada en esta página, con su fecha de
+actualización al inicio.</p>
 
-<p class="idioma">English</p>
-<h3>Privacy Policy (summary)</h3>
-<p>Luna Videos is a private personal desktop application operated by Eulices Ramiro May Pérez. It
-uses only the access tokens issued by TikTok, Google (YouTube) and Meta (Instagram) when the author
-authorizes the app with his own accounts, plus the title, description, tags and video file the
-author provides. All of it is stored locally on the author's own computer in a single file with
-restricted permissions. The app runs no servers, sends no data to any service of the author, and
-contains no analytics or tracking. Data travels over HTTPS only to the official platform APIs when
-publishing or refreshing a token. It collects no data about other people, sells or shares nothing,
-reads no messages or contacts, and uses no tracking cookies on this site. Tokens are kept until the
-author deletes them or revokes access, which can be done at any time in TikTok, Google or Meta
-security settings. Contact: eulicesmp@gmail.com.</p>
-
-<p class="pie">Luna Videos · <a href="index.html">Inicio</a> ·
-<a href="terminos.html">Términos del servicio</a></p>
+<p class="idioma" lang="en">English</p>
+<h3 lang="en">Privacy Policy (summary)</h3>
+<p lang="en">Luna Videos is a private personal desktop application operated by Eulices Ramiro May
+Pérez. It uses only the OAuth access tokens issued by TikTok, Google (YouTube) and Meta (Instagram)
+when the author authorizes the app with his own accounts, plus the title, description, tags and
+video file the author provides, and the public username of the connected account. All of it is
+stored locally on the author's own computer in a single <code>redes.json</code> file with
+permissions restricted to his system user. The app runs no servers, sends no data to any service of
+the author, and contains no analytics or tracking. Data travels over HTTPS only to the official
+platform APIs when publishing or refreshing a token. It collects no data about other people, sells
+or shares nothing with third parties, reads no messages or contacts, publishes nothing without the
+author confirming it, and uses no tracking cookies on this site. Tokens are kept until the author
+deletes them or revokes access, which can be done at any time in TikTok, Google or Meta security
+settings; deleting <code>redes.json</code> removes everything, and no copy exists elsewhere. There
+are no user accounts or central database, so there is no third party to request deletion from.
+Contact: eulicesmp@gmail.com.</p>
 </main>
+
+<footer>
+ <span>Luna Videos — última actualización: 18 de diciembre de 2026.</span>
+ <span>
+  <a href="index.html">Inicio</a> &middot;
+  <a href="terminos.html">Términos</a> &middot;
+  <a href="mailto:eulicesmp@gmail.com">Contacto</a>
+ </span>
+</footer>
+
+</div>
 </body>
 </html>

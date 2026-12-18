@@ -3,46 +3,179 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Luna Videos</title>
+<title>Luna Videos — herramienta personal para publicar videos propios</title>
+<meta name="description" content="Luna Videos es una aplicación de escritorio de uso personal que publica los videos de su autor en sus propias cuentas de TikTok, YouTube e Instagram mediante las interfaces oficiales de cada plataforma.">
+<link rel="canonical" href="https://eulicesmp.github.io/luna-videos/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
 <style>
- :root{color-scheme:dark}
- body{background:#0d0e11;color:#f3f4f8;font:16px/1.65 "Segoe UI",system-ui,sans-serif;margin:0;padding:48px 22px}
- main{max-width:760px;margin:0 auto}
- h1{font-size:30px;margin:0 0 6px}
- .sub{color:#a7abb5;margin:0 0 28px}
- h2{font-size:19px;margin:32px 0 8px}
- a{color:#8ab4ff}
- .caja{background:#16181d;border:1px solid #262a33;border-radius:14px;padding:18px 22px;margin:0 0 16px}
- ul{padding-left:22px;margin:8px 0}
- li{margin:5px 0}
- .pie{color:#7d818b;font-size:13px;margin-top:36px}
- code{background:#0a0b0e;border:1px solid #262a33;border-radius:7px;padding:2px 7px;font-family:Consolas,monospace;font-size:14px}
+:root{
+  color-scheme:light dark;
+  --bg:#0d0e11;--fg:#f3f4f8;--muted:#a7abb5;--card:#16181d;--line:#262a33;
+  --link:#8ab4ff;--code:#0a0b0e;--rule:#262a33;
+}
+@media (prefers-color-scheme: light){
+  :root{--bg:#f7f8fa;--fg:#14161b;--muted:#565c66;--card:#ffffff;--line:#e3e6ec;
+        --link:#1a4fd0;--code:#f0f2f6;--rule:#e3e6ec}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:16px/1.65 "Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  padding:0 20px}
+.envoltura{max-width:780px;margin:0 auto}
+header.top{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;
+  justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--line)}
+.marca{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:15px;
+  letter-spacing:.01em;color:var(--fg);text-decoration:none}
+.marca svg{color:var(--link);flex:none}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 10px;
+  border-radius:8px;border:1px solid transparent}
+nav a:hover{color:var(--fg);border-color:var(--line)}
+nav a[aria-current="page"]{color:var(--link);border-color:var(--line);background:var(--card)}
+main{padding:34px 0 0}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 26px;font-size:15px}
+h2{font-size:19px;margin:30px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+h3{font-size:16px;margin:22px 0 6px;color:var(--fg)}
+a{color:var(--link)}
+a:hover{text-decoration:none}
+ul{padding-left:22px;margin:8px 0}
+li{margin:6px 0}
+.caja{background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:16px 20px;margin:0 0 14px}
+.caja h2{margin-top:0;border-bottom:none;padding-bottom:0;font-size:17px}
+code{background:var(--code);border:1px solid var(--line);border-radius:7px;padding:2px 6px;
+  font-family:Consolas,ui-monospace,monospace;font-size:14px;
+  overflow-wrap:anywhere;word-break:break-word}
+.idioma{color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+  margin:36px 0 0}
+footer{margin:40px 0 0;padding:20px 0 40px;border-top:1px solid var(--line);
+  color:var(--muted);font-size:13px;display:flex;flex-wrap:wrap;gap:8px 14px;
+  justify-content:space-between;align-items:baseline}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--link);text-decoration:underline}
+@media (max-width:600px){
+  body{padding:0 14px}
+  h1{font-size:24px}
+  main{padding:24px 0 0}
+  .caja{padding:14px 16px}
+  header.top{padding:14px 0}
+  nav a{padding:5px 8px}
+  footer{flex-direction:column;gap:10px}
+}
 </style>
 </head>
 <body>
+<div class="envoltura">
+
+<header class="top">
+ <a class="marca" href="index.html">
+  <svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+   <path fill="currentColor" d="M40 8A24 24 0 0 0 40 56A40 40 0 0 1 40 8Z"/>
+  </svg>
+  Luna Videos
+ </a>
+ <nav aria-label="Principal">
+  <a href="index.html" aria-current="page">Inicio</a>
+  <a href="terminos.html">Términos</a>
+  <a href="privacidad.html">Privacidad</a>
+ </nav>
+</header>
+
 <main>
 <h1>Luna Videos</h1>
-<p class="sub">Aplicación de escritorio para publicar videos propios en TikTok, YouTube e Instagram.<br>
-Desktop app for publishing your own videos to TikTok, YouTube and Instagram.</p>
+<p class="sub">Herramienta de escritorio de uso personal para publicar los videos de su autor en sus
+propias cuentas de TikTok, YouTube e Instagram, mediante las interfaces oficiales de cada
+plataforma.</p>
 
 <div class="caja">
-<h2>Qué es / What it is</h2>
+<h2>Qué es</h2>
 <ul>
- <li>Luna Videos es una aplicación privada de escritorio que el autor usa para subir sus propios videos a sus propias cuentas. No ofrece servicios a terceros ni vende nada.</li>
- <li>Luna Videos is a private desktop application the author uses to upload his own videos to his own accounts. It provides no service to third parties and sells nothing.</li>
+<li>Luna Videos es una aplicación de escritorio de uso <b>personal</b>, operada por
+Eulices Ramiro May Pérez.</li>
+<li>Hace una sola cosa: subir los videos que el propio autor grabó y editó a las cuentas que son
+suyas, usando las APIs oficiales de cada plataforma.</li>
+<li>No es un servicio público: no tiene registro de usuarios, no se distribuye en tiendas de
+aplicaciones, no vende nada y no opera cuentas de otras personas.</li>
 </ul>
 </div>
 
 <div class="caja">
-<h2>Enlaces / Links</h2>
+<h2>Qué hace exactamente</h2>
 <ul>
- <li><a href="terminos.html">Términos del servicio / Terms of Service</a></li>
- <li><a href="privacidad.html">Aviso de privacidad / Privacy Policy</a></li>
+<li>Conecta la cuenta del autor con el inicio de sesión oficial de TikTok (Login Kit) y con las
+interfaces oficiales de Google y de Meta.</li>
+<li>Toma el archivo de video y sus datos (título, descripción y etiquetas) que el autor elige en su
+computadora.</li>
+<li>Publica ese contenido en la cuenta del autor mediante la Content Posting API de TikTok y las
+APIs equivalentes de YouTube e Instagram.</li>
+<li>Muestra en pantalla qué cuenta quedó conectada y si la última publicación se completó.</li>
+<li>Nada más: no lee, descarga, modifica ni republica contenido de otras cuentas.</li>
 </ul>
 </div>
 
-<p class="pie">Contacto / Contact: <a href="mailto:eulicesmp@gmail.com">eulicesmp@gmail.com</a><br>
-Última actualización / Last updated: 18 de diciembre de 2026.</p>
+<div class="caja">
+<h2>Datos que usa</h2>
+<ul>
+<li>Los <b>tokens de acceso de OAuth</b> que entregan TikTok, Google y Meta cuando el autor
+autoriza su propia cuenta.</li>
+<li>Los <b>datos de los propios videos</b> del autor (título, descripción, etiquetas y el archivo de
+video) y el nombre público de la cuenta conectada.</li>
+<li>Todo se guarda <b>solo en la computadora del autor</b>, en el archivo <code>redes.json</code>,
+con permisos restringidos a su usuario de Windows. La aplicación no tiene servidores propios y no
+incluye analítica ni rastreo.</li>
+<li>No se vende, renta ni comparte nada con terceros. El detalle completo está en el
+<a href="privacidad.html">aviso de privacidad</a>.</li>
+</ul>
+</div>
+
+<div class="caja">
+<h2>Cómo se revoca el acceso</h2>
+<ul>
+<li>En TikTok: Configuración y privacidad, Seguridad y permisos, Administrar permisos de
+aplicaciones; ahí se busca Luna Videos y se quita el acceso.</li>
+<li>En Google y en Meta: desde la sección de aplicaciones conectadas de cada cuenta.</li>
+<li>Al quitar el acceso, los tokens dejan de servir de inmediato. Para borrar todo lo guardado,
+basta eliminar el archivo <code>redes.json</code> de la computadora.</li>
+</ul>
+</div>
+
+<h2>Páginas del proyecto</h2>
+<ul>
+<li><a href="terminos.html">Términos del servicio</a></li>
+<li><a href="privacidad.html">Aviso de privacidad</a></li>
+</ul>
+
+<h2>Contacto</h2>
+<p>Dudas sobre la aplicación o sobre los datos:
+<a href="mailto:eulicesmp@gmail.com">eulicesmp@gmail.com</a></p>
+
+<p class="idioma" lang="en">English</p>
+<h3 lang="en">What this is</h3>
+<p lang="en">Luna Videos is a private desktop application operated by Eulices Ramiro May Pérez. It
+publishes the author's own videos to the author's own TikTok, YouTube and Instagram accounts
+through each platform's official APIs (TikTok Login Kit and Content Posting API, plus the Google
+and Meta equivalents). It is not a public service: there is no sign-up, no app store listing and
+nothing is sold. The only data it handles is the OAuth access tokens issued by those platforms and
+the author's own video files, titles, descriptions and tags. Everything is stored locally on the
+author's computer in a single <code>redes.json</code> file with restricted permissions; the app
+runs no servers and has no analytics. Nothing is sold or shared with third parties. Access can be
+revoked at any time from TikTok, Google or Meta security settings, and deleting
+<code>redes.json</code> removes all stored data. Contact: eulicesmp@gmail.com.</p>
 </main>
+
+<footer>
+ <span>Luna Videos — última actualización: 18 de diciembre de 2026.</span>
+ <span>
+  <a href="terminos.html">Términos</a> &middot;
+  <a href="privacidad.html">Privacidad</a> &middot;
+  <a href="mailto:eulicesmp@gmail.com">Contacto</a>
+ </span>
+</footer>
+
+</div>
 </body>
 </html>

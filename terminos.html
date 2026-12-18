@@ -4,27 +4,89 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Términos del servicio — Luna Videos</title>
+<meta name="description" content="Términos del servicio de Luna Videos, aplicación de escritorio de uso personal para publicar los videos de su autor en sus propias cuentas de TikTok, YouTube e Instagram.">
+<link rel="canonical" href="https://eulicesmp.github.io/luna-videos/terminos.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0d0e11" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
 <style>
- :root{color-scheme:dark}
- body{background:#0d0e11;color:#f3f4f8;font:16px/1.65 "Segoe UI",system-ui,sans-serif;margin:0;padding:48px 22px}
- main{max-width:760px;margin:0 auto}
- h1{font-size:28px;margin:0 0 4px}
- .sub{color:#a7abb5;margin:0 0 26px}
- h2{font-size:18px;margin:30px 0 8px;padding-bottom:6px;border-bottom:1px solid #262a33}
- h3{font-size:16px;margin:24px 0 6px;color:#c8ccd6}
- a{color:#8ab4ff}
- ul{padding-left:22px;margin:8px 0} li{margin:5px 0}
- .pie{color:#7d818b;font-size:13px;margin-top:38px}
- .idioma{color:#7d818b;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin:34px 0 0}
+:root{
+  color-scheme:light dark;
+  --bg:#0d0e11;--fg:#f3f4f8;--muted:#a7abb5;--card:#16181d;--line:#262a33;
+  --link:#8ab4ff;--code:#0a0b0e;--rule:#262a33;
+}
+@media (prefers-color-scheme: light){
+  :root{--bg:#f7f8fa;--fg:#14161b;--muted:#565c66;--card:#ffffff;--line:#e3e6ec;
+        --link:#1a4fd0;--code:#f0f2f6;--rule:#e3e6ec}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:16px/1.65 "Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  padding:0 20px}
+.envoltura{max-width:780px;margin:0 auto}
+header.top{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;
+  justify-content:space-between;padding:20px 0;border-bottom:1px solid var(--line)}
+.marca{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:15px;
+  letter-spacing:.01em;color:var(--fg);text-decoration:none}
+.marca svg{color:var(--link);flex:none}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a{color:var(--muted);text-decoration:none;font-size:14px;padding:6px 10px;
+  border-radius:8px;border:1px solid transparent}
+nav a:hover{color:var(--fg);border-color:var(--line)}
+nav a[aria-current="page"]{color:var(--link);border-color:var(--line);background:var(--card)}
+main{padding:34px 0 0}
+h1{font-size:28px;line-height:1.2;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 26px;font-size:15px}
+h2{font-size:19px;margin:30px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
+h3{font-size:16px;margin:22px 0 6px;color:var(--fg)}
+a{color:var(--link)}
+a:hover{text-decoration:none}
+ul{padding-left:22px;margin:8px 0}
+li{margin:6px 0}
+code{background:var(--code);border:1px solid var(--line);border-radius:7px;padding:2px 6px;
+  font-family:Consolas,ui-monospace,monospace;font-size:14px;
+  overflow-wrap:anywhere;word-break:break-word}
+.idioma{color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+  margin:36px 0 0}
+footer{margin:40px 0 0;padding:20px 0 40px;border-top:1px solid var(--line);
+  color:var(--muted);font-size:13px;display:flex;flex-wrap:wrap;gap:8px 14px;
+  justify-content:space-between;align-items:baseline}
+footer a{color:var(--muted);text-decoration:none}
+footer a:hover{color:var(--link);text-decoration:underline}
+@media (max-width:600px){
+  body{padding:0 14px}
+  h1{font-size:23px}
+  main{padding:24px 0 0}
+  header.top{padding:14px 0}
+  nav a{padding:5px 8px}
+  footer{flex-direction:column;gap:10px}
+}
 </style>
 </head>
 <body>
+<div class="envoltura">
+
+<header class="top">
+ <a class="marca" href="index.html">
+  <svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+   <path fill="currentColor" d="M40 8A24 24 0 0 0 40 56A40 40 0 0 1 40 8Z"/>
+  </svg>
+  Luna Videos
+ </a>
+ <nav aria-label="Principal">
+  <a href="index.html">Inicio</a>
+  <a href="terminos.html" aria-current="page">Términos</a>
+  <a href="privacidad.html">Privacidad</a>
+ </nav>
+</header>
+
 <main>
 <h1>Términos del servicio</h1>
 <p class="sub">Luna Videos — última actualización: 18 de diciembre de 2026.</p>
 
 <p>Estos términos rigen el uso de <b>Luna Videos</b> ("la aplicación"), una aplicación de escritorio
-de uso personal operada por Eulices Ramiro May Pérez ("el autor"). Al usar la aplicación aceptas
+de uso personal operada por Eulices Ramiro May Pérez ("el autor"). Al usar la aplicación se aceptan
 estos términos.</p>
 
 <h2>1. Qué hace la aplicación</h2>
@@ -34,15 +96,18 @@ pertenecen (TikTok, YouTube e Instagram), usando las interfaces oficiales de cad
 <li>La aplicación no ofrece servicios a terceros, no gestiona cuentas ajenas y no vende ningún
 producto o servicio.</li>
 <li>La aplicación se ejecuta únicamente en la computadora del autor.</li>
+<li>No hay registro de usuarios, cuentas, suscripciones ni pagos de ningún tipo.</li>
 </ul>
 
 <h2>2. Cuentas y autorización</h2>
 <ul>
-<li>Para publicar, el autor autoriza la aplicación con su propia cuenta mediante el inicio de sesión
-oficial de cada plataforma (OAuth).</li>
+<li>Para publicar, el autor autoriza la aplicación con su propia cuenta mediante el inicio de
+sesión oficial de cada plataforma (OAuth).</li>
 <li>La aplicación actúa solo en las cuentas que el autor autorizó expresamente.</li>
 <li>El autor puede retirar la autorización en cualquier momento desde la configuración de
-seguridad de la plataforma correspondiente.</li>
+seguridad de la plataforma correspondiente, sin necesidad de avisar a nadie ni pagar nada.</li>
+<li>Los tokens de acceso se guardan solo en la computadora del autor. Ver el
+<a href="privacidad.html">aviso de privacidad</a> para el detalle.</li>
 </ul>
 
 <h2>3. Contenido</h2>
@@ -55,16 +120,20 @@ legislación aplicable.</li>
 
 <h2>4. Uso aceptable</h2>
 <ul>
-<li>Prohibido usar la aplicación para publicar contenido ilegal, engañoso, de spam, o que infrinja
-derechos de terceros.</li>
-<li>Prohibido usar la aplicación para operar cuentas que no sean del autor.</li>
+<li>Queda prohibido usar la aplicación para publicar contenido ilegal, engañoso, de spam, o que
+infrinja derechos de terceros.</li>
+<li>Queda prohibido usar la aplicación para operar cuentas que no sean del autor.</li>
+<li>Queda prohibido usar la aplicación para automatizar interacciones (seguir, comentar, dar me
+gusta) o para recopilar datos de otras personas. La aplicación no hace nada de eso.</li>
 </ul>
 
 <h2>5. Disponibilidad y garantías</h2>
 <ul>
 <li>La aplicación se entrega "tal cual", sin garantía de ningún tipo.</li>
 <li>Las publicaciones dependen de los servicios de cada plataforma; el autor no controla su
-disponibilidad ni sus políticas.</li>
+disponibilidad, sus límites de uso ni sus políticas.</li>
+<li>Las cuentas nuevas en TikTok pueden tener la publicación restringida a borrador o a contenido
+privado hasta que la plataforma audite la aplicación. Eso lo decide TikTok, no la aplicación.</li>
 </ul>
 
 <h2>6. Limitación de responsabilidad</h2>
@@ -73,25 +142,40 @@ lucro cesante derivados del uso de la aplicación. Al ser una herramienta de uso
 relación comercial con terceros.</p>
 
 <h2>7. Cambios</h2>
-<p>Estos términos pueden actualizarse. La versión vigente es siempre la publicada en esta página.</p>
+<p>Estos términos pueden actualizarse. La versión vigente es siempre la publicada en esta página,
+con su fecha de actualización al inicio.</p>
 
-<h2>8. Contacto</h2>
+<h2>8. Ley aplicable</h2>
+<p>Estos términos se rigen por la legislación aplicable en los Estados Unidos Mexicanos, lugar donde
+el autor utiliza la aplicación.</p>
+
+<h2>9. Contacto</h2>
 <p><a href="mailto:eulicesmp@gmail.com">eulicesmp@gmail.com</a></p>
 
-<p class="idioma">English</p>
-<h3>Terms of Service (summary)</h3>
-<p>Luna Videos is a private desktop application operated by Eulices Ramiro May Pérez. It publishes
-the author's own videos to the author's own TikTok, YouTube and Instagram accounts through each
-platform's official interfaces. It offers no service to third parties, manages no other accounts and
-sells nothing. The author authorizes the app with his own accounts via each platform's official
-OAuth login and may revoke access at any time. All published content is created and owned by the
-author, who is solely responsible for complying with each platform's rules and applicable law. The
-app is provided "as is", without warranty; publishing depends on third-party platforms. To the
-extent permitted by law, the author is not liable for indirect damages, data loss or lost profits.
-Contact: eulicesmp@gmail.com.</p>
-
-<p class="pie">Luna Videos · <a href="index.html">Inicio</a> ·
-<a href="privacidad.html">Aviso de privacidad</a></p>
+<p class="idioma" lang="en">English</p>
+<h3 lang="en">Terms of Service (summary)</h3>
+<p lang="en">Luna Videos is a private desktop application operated by Eulices Ramiro May Pérez. It
+publishes the author's own videos to the author's own TikTok, YouTube and Instagram accounts
+through each platform's official interfaces. It offers no service to third parties, manages no
+other accounts, has no sign-up and sells nothing. The author authorizes the app with his own
+accounts via each platform's official OAuth login and may revoke access at any time from the
+platform's security settings. All published content is created and owned by the author, who is
+solely responsible for complying with each platform's rules and applicable law. The app is
+provided "as is", without warranty; publishing depends on third-party platforms and TikTok may
+restrict new accounts to draft or private posts until it audits the app. To the extent permitted
+by law, the author is not liable for indirect damages, data loss or lost profits. These terms are
+governed by the laws of Mexico. Contact: eulicesmp@gmail.com.</p>
 </main>
+
+<footer>
+ <span>Luna Videos — última actualización: 18 de diciembre de 2026.</span>
+ <span>
+  <a href="index.html">Inicio</a> &middot;
+  <a href="privacidad.html">Privacidad</a> &middot;
+  <a href="mailto:eulicesmp@gmail.com">Contacto</a>
+ </span>
+</footer>
+
+</div>
 </body>
 </html>
